@@ -1,6 +1,8 @@
 # udemy-courses-analysis-dashboard
 This project presents an interactive Udemy Course Analysis Dashboard built to explore trends in course performance, pricing, and user engagement. The dashboard provides key insights into subscriber behavior, course ratings, pricing strategies, and publishing trends using data visualization techniques.
+
 Key Insights
+
 1.The platform has over 38M+ subscribers and 3M+ reviews, with an average rating of around 4.0, indicating generally high user satisfaction.
 
 2.Most highly subscribed courses maintain ratings between 4.0–4.8, showing a positive correlation between quality and popularity.
